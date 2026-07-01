@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated data and model artifacts
+data/processed/
+checkpoints/
+results/**/raw_results.pkl
+results/**/trained_models/
+
+# Runtime outputs
+*.log
+*.tmp
+*.bak
